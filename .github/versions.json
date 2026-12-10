@@ -9,5 +9,6 @@
   {"product": "python", "latest": false, "patterns": ["[Pp]ython ?(3\\.\\d+)", "python@(3\\.\\d+)"]},
   {"product": "apache-kafka", "patterns": ["kafka_2\\.13-(\\d+\\.\\d+)"]},
   {"product": "ruby", "patterns": ["ruby@(\\d+\\.\\d+)"]},
-  {"product": "terraform", "patterns": ["terraform@(1\\.\\d+)"]}
+  {"product": "terraform", "patterns": ["terraform@(1\\.\\d+)"]},
+  {"product": "redis", "patterns": ["redis:(\\d+\\.\\d+)"]}
 ]
